@@ -1,0 +1,376 @@
+/* =========================================================
+   Assistant Diagnostic Cardiomégalie – Style Médical Premium
+   ========================================================= */
+
+/* --- Google Fonts --- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* --- Variables couleurs --- */
+:root {
+    --green:    #1a8e5c;
+    --green-lt: #e8f7f1;
+    --blue:     #0056b3;
+    --blue-lt:  #e8f0fb;
+    --red:      #f44336;
+    --red-lt:   #fdecea;
+    --orange:   #f57c00;
+    --orange-lt:#fff3e0;
+    --white:    #ffffff;
+    --bg:       #f0f4f8;
+    --card-bg:  #ffffff;
+    --border:   #dde3ec;
+    --text:     #1e2a3a;
+    --text-sm:  #5a6a7e;
+    --shadow:   0 4px 20px rgba(0,0,0,0.08);
+    --radius:   14px;
+}
+
+/* --- Reset global --- */
+html, body, [class*="css"] {
+    font-family: 'Inter', 'Segoe UI', sans-serif !important;
+    color: var(--text) !important;
+}
+
+/* --- Fond de page --- */
+.stApp {
+    background: linear-gradient(135deg, #eef2f7 0%, #f5f7fa 100%) !important;
+}
+
+/* =========================================================
+   HEADER / HERO
+   ========================================================= */
+.app-header {
+    background: linear-gradient(135deg, #0056b3 0%, #1a8e5c 100%);
+    border-radius: var(--radius);
+    padding: 28px 36px;
+    margin-bottom: 24px;
+    box-shadow: 0 8px 32px rgba(0,86,179,0.25);
+    animation: fadeInDown 0.6s ease;
+}
+
+.app-header h1 {
+    color: #ffffff !important;
+    font-size: 1.8rem !important;
+    font-weight: 700 !important;
+    margin: 0 0 6px 0 !important;
+}
+
+.app-header p {
+    color: rgba(255,255,255,0.85) !important;
+    margin: 0 !important;
+    font-size: 0.95rem !important;
+}
+
+/* =========================================================
+   CARDS
+   ========================================================= */
+.card {
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    padding: 24px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    margin-bottom: 18px;
+    animation: fadeIn 0.5s ease;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+}
+
+/* Card Normal */
+.card-normal {
+    background: var(--green-lt);
+    border: 2px solid var(--green);
+}
+
+/* Card Cardiomégalie */
+.card-cardio {
+    background: var(--red-lt);
+    border: 2px solid var(--red);
+}
+
+/* Card Avertissement */
+.card-warning {
+    background: var(--orange-lt);
+    border: 2px solid var(--orange);
+}
+
+/* Card info bleue */
+.card-info {
+    background: var(--blue-lt);
+    border: 2px solid var(--blue);
+}
+
+/* =========================================================
+   DIAGNOSTIC BADGE
+   ========================================================= */
+.diag-badge {
+    display: inline-block;
+    padding: 10px 24px;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 12px;
+}
+
+.diag-badge-normal {
+    background: var(--green);
+    color: white;
+}
+
+.diag-badge-cardio {
+    background: var(--red);
+    color: white;
+}
+
+/* =========================================================
+   BARRE DE PROBABILITÉ
+   ========================================================= */
+.prob-bar-container {
+    background: #e0e0e0;
+    border-radius: 50px;
+    height: 14px;
+    overflow: hidden;
+    margin: 10px 0;
+}
+
+.prob-bar-fill {
+    height: 100%;
+    border-radius: 50px;
+    transition: width 1s ease;
+    background: linear-gradient(90deg, var(--green), #2ecc71);
+}
+
+.prob-bar-fill-red {
+    background: linear-gradient(90deg, #e53935, #ff7043);
+}
+
+/* =========================================================
+   MÉTRIQUES CTR
+   ========================================================= */
+.metric-box {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 16px 20px;
+    border: 1px solid var(--border);
+    text-align: center;
+    box-shadow: var(--shadow);
+}
+
+.metric-value {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.metric-label {
+    font-size: 0.78rem;
+    color: var(--text-sm);
+    margin-top: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* =========================================================
+   BOUTONS
+   ========================================================= */
+.stButton > button {
+    background: linear-gradient(135deg, var(--blue) 0%, #1a8e5c 100%) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 10px !important;
+    padding: 12px 32px !important;
+    font-size: 1rem !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.4px !important;
+    transition: all 0.25s ease !important;
+    box-shadow: 0 4px 14px rgba(0,86,179,0.3) !important;
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 24px rgba(0,86,179,0.4) !important;
+    filter: brightness(1.05) !important;
+}
+
+.stButton > button:active {
+    transform: translateY(0px) !important;
+}
+
+/* Bouton PDF */
+.btn-pdf > button {
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%) !important;
+    box-shadow: 0 4px 14px rgba(106,17,203,0.3) !important;
+}
+
+/* =========================================================
+   SIDEBAR
+   ========================================================= */
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #0a1628 0%, #0f2540 100%) !important;
+    border-right: 1px solid rgba(255,255,255,0.08) !important;
+}
+
+[data-testid="stSidebar"] * {
+    color: #cdd5e0 !important;
+}
+
+[data-testid="stSidebar"] .stSelectbox label,
+[data-testid="stSidebar"] .stRadio label {
+    color: #8fa3b8 !important;
+    font-size: 0.82rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+}
+
+.sidebar-logo {
+    text-align: center;
+    padding: 16px 0 24px;
+    font-size: 2.8rem;
+}
+
+.sidebar-title {
+    text-align: center;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #ffffff !important;
+    margin-bottom: 4px;
+}
+
+.sidebar-subtitle {
+    text-align: center;
+    font-size: 0.78rem;
+    color: #6b82a0 !important;
+    margin-bottom: 20px;
+}
+
+.sidebar-divider {
+    border: none;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    margin: 16px 0;
+}
+
+/* =========================================================
+   HISTORIQUE
+   ========================================================= */
+.history-item {
+    background: rgba(255,255,255,0.04);
+    border-radius: 10px;
+    padding: 10px 14px;
+    margin-bottom: 8px;
+    border-left: 3px solid var(--green);
+    transition: background 0.2s ease;
+}
+
+.history-item:hover {
+    background: rgba(255,255,255,0.08);
+}
+
+.history-item-cardio {
+    border-left-color: var(--red);
+}
+
+.history-date {
+    font-size: 0.72rem;
+    color: #6b82a0;
+    margin-bottom: 2px;
+}
+
+.history-result {
+    font-size: 0.88rem;
+    font-weight: 600;
+}
+
+/* =========================================================
+   UPLOAD ZONE
+   ========================================================= */
+[data-testid="stFileUploader"] {
+    border: 2px dashed var(--border) !important;
+    border-radius: var(--radius) !important;
+    background: #f8fafc !important;
+    transition: border-color 0.3s ease !important;
+}
+
+[data-testid="stFileUploader"]:hover {
+    border-color: var(--blue) !important;
+}
+
+/* =========================================================
+   TABS
+   ========================================================= */
+.stTabs [data-baseweb="tab-list"] {
+    background: #f0f4f8 !important;
+    border-radius: 10px !important;
+    padding: 4px !important;
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: 8px !important;
+    font-weight: 500 !important;
+    transition: all 0.2s ease !important;
+}
+
+.stTabs [aria-selected="true"] {
+    background: white !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1) !important;
+}
+
+/* =========================================================
+   PROGRESS / SPINNER
+   ========================================================= */
+.stProgress > div > div > div > div {
+    background: linear-gradient(90deg, var(--blue), var(--green)) !important;
+}
+
+/* =========================================================
+   IMAGES
+   ========================================================= */
+.stImage img {
+    border-radius: 10px !important;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12) !important;
+}
+
+/* =========================================================
+   SECTION TITLES
+   ========================================================= */
+.section-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--blue);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--blue-lt);
+}
+
+/* =========================================================
+   ANIMATITONS
+   ========================================================= */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to   { opacity: 1; transform: translateY(0);     }
+}
+
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-16px); }
+    to   { opacity: 1; transform: translateY(0);     }
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1);    }
+    50%       { transform: scale(1.04); }
+}
+
+.pulse { animation: pulse 2s infinite ease-in-out; }
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+@media (max-width: 768px) {
+    .app-header { padding: 18px 20px; }
+    .app-header h1 { font-size: 1.3rem !important; }
+    .metric-value { font-size: 1.5rem; }
+}
